@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 Data Science Projects:</h2>
 
-- <b>Exploratory Data Analysis & Statistical Testing</b>
+- <b>Determining Drivers of Subscriber Engagement & Attrition (Jupyter Notebook)</b>
   - [Netflix Exploratory Data Analysis (EDA) & Statistical Testing](https://github.com/Ethan-Abdul/LABURL)
 
 <h2> 📜 Certifications </h2>
