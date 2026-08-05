@@ -35,7 +35,7 @@
 [<img align="left" alt="JoshMadakor | Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][gmail]
 
 [linkedin]: https://www.linkedin.com/in/ethan-abdul-043b253a9
-[gmail]: https://mail.google.com/in/ethanabdul
+[gmail]: https://mail.google.com/in/ethanabdul@gmail.com
 
 <!--
 **Ethan-Abdul/Ethan-Abdul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
