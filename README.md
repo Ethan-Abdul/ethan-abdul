@@ -3,7 +3,7 @@
 <h2> 💻 Data Science Projects</h2>
 
 - <b>Determining Drivers of Subscriber Engagement & Attrition (Personal Jupyter Notebook)</b>
-  - [Netflix Exploratory Data Analysis (EDA) & Statistical Testing](https://github.com/Ethan-Abdul/LABURL)
+  - [Netflix Exploratory Data Analysis (EDA) & Statistical Testing](https://github.com/Ethan-Abdul/NetflixEDA)
  
 - <b>Tree-Based, Clustering, Logistic Regression, ANN, & CNN Model Implementations (Academic Jupyter Notebook)</b>
   - [Data Mining & Neural Networks Coursework Notebook](https://github.com/Ethan-Abdul/LABURL)
