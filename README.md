@@ -6,7 +6,7 @@
   - [Netflix Exploratory Data Analysis (EDA) & Statistical Testing](https://github.com/Ethan-Abdul/NetflixEDA)
  
 - <b>Tree-Based, Clustering, Logistic Regression, ANN Model Implementations (Academic Jupyter Notebook)</b>
-  - [Data Mining & Neural Networks Coursework Notebook](https://github.com/Ethan-Abdul/LABURL)
+  - [Data Mining & Neural Networks Coursework Notebooks](https://github.com/Ethan-Abdul/LABURL)
 
 <h2> 🔭 Current Projects </h2>
 
